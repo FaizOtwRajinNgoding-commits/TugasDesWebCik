@@ -6,15 +6,42 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Login</h1>
+    <section id="pricely">
+        <h1>Pricely</h1>
+        <a>PRICE MANAGEMENT</a>
+        <h2>Selamat datang kembali</h2>
+        <a>Masuk untuk mengakses pengelolaan harga warung</a><br>
+        <br>
+    </section>
+    <section id="login">
+        <a>MASUK SEBAGAI</a><br>
+        <select id="Pemilik Warung" name="Pemilik Warung">
+            <option value="Pemilik Warung">Pemilik Warung</option>
+            <option value="Penjaga Warung">Penjaga Warung</option>
+            </select>
+<br>
+    <h3>Email</h3>
     <form>
-        <label for="username">Username:</label>
-        <input type="text" id="username" name="username" required>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="nama@gmail.com" name="email" required>
         <br><br>
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password" required>
+        <label for="password">Kata Sandi:</label><br>
+        <input type="password" id="password" placeholder="Masukkan kata sandi" name="password" required>
         <br><br>
-        <button type="submit">Login</button>
+        <label for="Ingat saya">
+        <input type="checkbox" id="Ingat saya" name="Ingat saya">Ingat saya</label>
+        <br></br>
     </form>
+    <button type="submit">Masuk ke dashboard</button>
+    <br>
+    <div style="display: flex; align-items: center; gap: 16px; color: #5f7075; font-family: sans-serif; font-size: 14px; margin: 20px 0;">
+  <span style="flex: 1; height: 1px; background-color: #d6e1e4;"></span>
+  <span>atau</span>
+  <span style="flex: 1; height: 1px; background-color: #d6e1e4;"></span>
+</div>
+<p style="text-align: center;">Belum punya akun? Daftar disini</p>
+<p style="text-align: center;">Akses dashboard hanya untuk akun yang terdaftar</p>
+    </section>
+
 </body>
 </html>
