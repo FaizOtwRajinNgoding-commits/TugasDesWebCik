@@ -1,0 +1,468 @@
+:root {
+    --warna-utama: #123345;
+    --warna-sekunder: #146B7D;
+    --warna-background: #F5F9FA;
+    --warna-teks: #1F2E36;
+    --warna-garis: #ffffff;
+    --font-judul: "Inter", "Avenir Next", "Segoe UI", Arial, sans-serif;
+    --font-isi: "Inter", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: var(--warna-background);
+    color: var(--warna-teks);
+    font-family: var(--font-isi);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#pricely {
+    background-color: var(--warna-utama);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#pricely h1 {
+    color: var(--warna-garis);
+    font-family: var(--font-judul);
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+#pricely a {
+    color: var(--warna-garis);
+    font-family: var(--font-isi);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#selamat-datang {
+    font-family: var(--font-isi);
+    font-size: 1rem;
+    line-height: 1.6;
+
+}
+
+#login {
+    font-family: var(--font-isi);
+    font-size: 1rem;
+}
+
+#login a {
+    color: var(--warna-utama);
+    font-family: var(--font-isi);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#login select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--warna-garis);
+    border-radius: 12px;
+    background-color: var(--warna-garis);
+    color: var(--warna-teks);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: 2px solid var(--warna-sekunder);
+    outline-offset: 2px;
+}
+
+#login select option {
+    background-color: var(-warna-garis);
+    color: var(--warna-teks);
+    padding: 10px;
+    font-weight: 600;
+}
+
+#login h3 {
+    font-family: var(--font-isi);
+    color: var(--warna-teks);
+}
+
+form {
+    font-family: var(--font-isi);
+    max-width: 340px;
+}
+
+form label {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--warna-isi);
+    margin-bottom: 6px;
+}
+
+form input[type="email"], form input[type="password"] {
+    width: 100%;
+    max-width: 300px; /* Batasi lebar kotak agar tidak sampai ujung */
+    display: block;   /* Supaya tiap kotak tetap turun ke baris baru */
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1.5px solid #d5dfe3;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #16262e;
+    background-color: #ffffff;
+    margin-bottom: 16px;
+    outline: none;
+}
+
+form label[for="Ingat saya"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    color: #F5F9FA;
+    cursor: pointer;
+}
+
+form label[for="Ingat saya"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    color: #1F2E36;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+form input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #126173;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    width: 100%;
+    max-width: 340px;
+    padding: 14px;
+    background-color: #126173;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+a[href="dashboard.html"] {
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    max-width: 340px;
+}
+
+a[href="dashboard.html"] button {
+    width: 100%;
+    padding: 14px;
+    background-color: #123345;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: var(--font-isi);
+    cursor: pointer;
+}
+
+a[href="dashboard.html"] button:hover {
+    background-color: #1F2E36;
+}
+
+#informasi-warung {
+    background-color: #ffffff;
+    max-width: 1000px;
+    padding: 24px;
+    border-radius: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0, 04);
+    box-sizing: border-box;
+}
+
+.header-warung {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.logo-warung {
+    width: 95px;
+    height: 95px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.teks-warung h2 {
+    font-size: 20px;
+    color: #16262e;
+    margin: 0 0 4px 0;
+}
+
+.teks-warung p {
+  font-size: 13px;
+  color: #6b7c85;
+  margin: 0;
+}
+
+#informasi-warung h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2e36;
+    margin: 0 0 6px 0;
+}
+
+#informasi-warung input[type="text"] {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  box-sizing: border-box;
+  padding: 12px 12px;
+  border: 1px solid #126173; 
+  border-radius: 10px;
+  font-size: 14px;
+  color: #16262e;
+  background-color: #ffffff;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+#informasi-warung input[type="text"]::placeholder {
+    color: #82939c;
+}
+
+#informasi-warung input[type="text"]:focus {
+    border-color: #146b7d;
+}
+
+#informasi-warung button {
+    width: 100%;
+    padding: 14px;
+    background-color: #146b7d;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#informasi-warung button:hover {
+    background-color: #1f2e36;
+}
+
+ #akun-pemilik {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    max-width: 1000px;
+    padding: 24px;
+    border-radius: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+}
+
+#akun-pemilik h2 {
+    font-size: 20px;
+    color: #16262e;
+    margin: 0 0 6px 0;
+}
+
+#akun-pemilik p {
+    font-size: 13px;
+    color: #1f2e36;
+    margin: 0 0 6px 0;
+}
+
+#akun-pemilik strong:first-of-type {
+    display: block;
+    font-size: 15px;
+    color: #16262e;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #e5ecef;
+}
+
+#akun-pemilik strong:last-of-type {
+    display: block;
+    font-size: 16px;
+    color: #1f2e36;
+    letter-spacing: 2px;
+}
+
+#akun-pemilik button {
+    width: 100%;
+    padding: 13px;
+    background-color: #ffffff;
+    color: #126173;
+    border: 1.5px solid #d5dfe3;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#akun-pemilik button:hover {
+    background-color: #f3f8f9;
+    border-color: #126173;
+}
+
+#preferensi-aplikasi {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    max-width: 1000px;
+    padding: 24px;
+    border-radius: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+}
+
+#preferensi-aplikasi h2 {
+    font-size: 20px;
+    color: #1f2e36;
+    margin: 0 0 6px 0;
+}
+
+#preferensi-aplikasi > p {
+    font-size: 13px;
+    color: #1f1f1f;
+    margin: 0 0 20px 0;
+}
+
+#preferensi-aplikasi > div {
+    justify-content: space-between;
+    padding: 16px 0;
+}
+
+#preferensi-aplikasi > div:first-of-type {
+    border-bottom: 1px solid #ffffff;
+}
+
+#preferensi-aplikasi > div p {
+    margin: 0;
+    font-size: 13px;
+    color: #1f1f1f;
+}
+
+#preferensi-aplikasi > div p strong {
+    display: block;
+    font-size: 15px;
+    color: #16262e;
+    margin-bottom: 4px;
+}
+
+#preferensi-aplikasi input[type="checkbox"] {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    appearance: none;
+    -webkit-appearance: none;
+    width: 48px !important;
+    height: 28px !important;
+    min-width: 48px;
+    background-color: #dce4e8;
+    border: none;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.25s ease;
+}
+
+#preferensi-aplikasi input[type="checkbox"]::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.25s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+#preferensi-aplikasi input[type="checkbox"]:checked {
+  background-color: #126173;
+}
+
+#preferensi-aplikasi input[type="checkbox"]:checked::before {
+  transform: translateX(20px);
+}
+
+#preferensi-aplikasi button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 16px;
+    background-color: #126173;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#preferensi-aplikasi button:hover {
+    background-color: #0e4f5e;
+}
+
+#sesi-akses {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    max-width: 1000px;
+    padding: 24px;
+    border-radius: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+}
+
+#sesi-akses h2 {
+    font-size: 20px;
+    color: #1f1f1f;
+    margin: 0 0 6px 0;
+}
+
+#sesi-akses h3 {
+    font-size: 15px;
+    color: #1f2e36;
+    margin: 20px 0 4px 0;
+}
+
+#sesi-akses p {
+    font-size: 13px;
+    color: #1f2e36;
+    margin: 0;
+}
+
+#sesi-akses button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 16px;
+    background-color: #ffffff;
+    color: #b5473c;
+    border: 1.5px solid #d5dfe3;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#sesi-akses button:hover {
+    background-color: #fdf4f3;
+    border-color: #b5473c;
+}
+
+#sesi-akses button:hover {
+    background-color: #fdf4f3;
+    border-color: #b5473c;
+}
+
+#sesi-akses p:last-of-type {
+    font-size: 12px;
+    color: #82939c;
+    margin-top: 16px;
+}
