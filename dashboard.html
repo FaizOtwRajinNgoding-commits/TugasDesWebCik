@@ -1,13 +1,347 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Dashboard - Pricely.</title>
+    <!-- Sesuaikan nama file dengan file CSS milik temanmu -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <header></header>
-    <body></body>
-    <footer></footer>
+<body class="halaman-dashboard">
+    <!-- Header Utama: menggunakan id="pricely" agar langsung terhubung dengan CSS teman -->
+    <header id="pricely">
+        <div class="brand-pricely">
+            <h1>Pricely.</h1>
+            <p>PRICE MANAGEMENT</p>
+        </div>
+
+        <a href="pengaturan.html" class="profil-admin" aria-label="Pengaturan profil Admin Warung">
+            <div class="info-admin">
+                <span class="nama-admin">Admin Warung</span>
+                <span class="peran-admin">Pemilik</span>
+            </div>
+            <span class="avatar-admin" aria-hidden="true">AR</span>
+        </a>
+    </header>
+
+    <main>
+        <!-- Judul & Status Halaman -->
+        <header class="header-dashboard">
+            <div class="judul-status">
+                <h2>Dashboard</h2>
+                <span class="status-warung" role="status">Warung aktif</span>
+            </div>
+            <p>Pantau dan perbarui harga barang warung.</p>
+        </header>
+
+        <!-- Section 1: Ringkasan warung -->
+        <section id="ringkasan-warung" aria-labelledby="judul-ringkasan">
+            <h3 id="judul-ringkasan">Ringkasan warung</h3>
+            <p>Semua perubahan harga tersinkronisasi ke penjaga warung.</p>
+
+            <dl class="daftar-ringkasan">
+                <div class="kartu-ringkasan">
+                    <dt>
+                        Total barang
+                        <span class="sublabel-ringkasan">12 kategori</span>
+                    </dt>
+                    <dd>248</dd>
+                </div>
+
+                <div class="kartu-ringkasan">
+                    <dt>
+                        Harga diperbarui
+                        <span class="sublabel-ringkasan">Hari ini</span>
+                    </dt>
+                    <dd>18</dd>
+                </div>
+
+                <div class="kartu-ringkasan">
+                    <dt>
+                        Perubahan harga
+                        <span class="sublabel-ringkasan">7 hari terakhir</span>
+                    </dt>
+                    <dd>24</dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- Section 2: Update harga cepat -->
+        <section id="update-harga-cepat" aria-labelledby="judul-update-harga">
+            <h3 id="judul-update-harga">Update harga cepat</h3>
+            <p>Ubah harga barang langsung dari satu tampilan</p>
+
+            <!-- Form Pencarian -->
+            <form class="form-cari" role="search" action="#" method="get">
+                <label for="cari-barang" class="sr-only">Cari nama barang atau SKU</label>
+                <input
+                    type="search"
+                    id="cari-barang"
+                    name="q"
+                    placeholder="Nama barang atau SKU"
+                >
+                <!-- Menggunakan type="button" agar tidak terkena style global button[type="submit"] -->
+                <button type="button" aria-label="Cari barang">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Form Pembaruan Harga -->
+            <form class="form-update-harga" action="#" method="post">
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h4>Minyak goreng 1L</h4>
+                        <span class="badge-status status-berubah">Berubah</span>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 18.000</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-minyak-goreng">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-minyak-goreng"
+                                name="harga_minyak_goreng"
+                                inputmode="numeric"
+                                value="Rp 18.500"
+                            >
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h4>Gula pasir 1 kg</h4>
+                        <span class="badge-status status-berubah">Berubah</span>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 16.500</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-gula-pasir">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-gula-pasir"
+                                name="harga_gula_pasir"
+                                inputmode="numeric"
+                                value="Rp 17.000"
+                            >
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h4>Mi instan goreng</h4>
+                        <span class="badge-status status-tetap">Tetap</span>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 3.500</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-mi-instan">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-mi-instan"
+                                name="harga_mi_instan"
+                                inputmode="numeric"
+                                value="Rp 3.500"
+                            >
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Otomatis terkena style button[type="submit"] dari CSS teman -->
+                <button type="submit">Simpan perubahan &rarr;</button>
+            </form>
+        </section>
+
+        <!-- Section 3: Riwayat perubahan -->
+        <section id="riwayat-perubahan" aria-labelledby="judul-riwayat">
+            <h3 id="judul-riwayat">Riwayat perubahan</h3>
+            <p>Aktivitas harga terbaru</p>
+
+            <ol class="daftar-riwayat">
+                <li class="item-riwayat">
+                    <span class="ikon-riwayat" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                    <div class="detail-riwayat">
+                        <h4>Minyak goreng 1L</h4>
+                        <p>Rp 18.000 &rarr; 18.500</p>
+                    </div>
+                    <time datetime="10:42">10:42</time>
+                </li>
+
+                <li class="item-riwayat">
+                    <span class="ikon-riwayat" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                    <div class="detail-riwayat">
+                        <h4>Gula pasir 1 kg</h4>
+                        <p>Rp 16.500 &rarr; 17.000</p>
+                    </div>
+                    <time datetime="09:18">09:18</time>
+                </li>
+
+                <li class="item-riwayat">
+                    <span class="ikon-riwayat" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                    <div class="detail-riwayat">
+                        <h4>Kopi sachet</h4>
+                        <p>Rp 2.000 &rarr; 2.500</p>
+                    </div>
+                    <!-- Tambahkan atribut datetime="YYYY-MM-DD" jika data sudah dinamis -->
+                    <time>Kemarin</time>
+                </li>
+
+                <li class="item-riwayat">
+                    <span class="ikon-riwayat" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                    <div class="detail-riwayat">
+                        <h4>Tepung terigu 1 kg</h4>
+                        <p>Rp 12.000 &rarr; 12.500</p>
+                    </div>
+                    <time>Kemarin</time>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Section 4: Master barang -->
+        <section id="master-barang" aria-labelledby="judul-master">
+            <h3 id="judul-master">Master barang</h3>
+            <p>Kelola katalog, kategori, dan ketersediaan barang</p>
+
+            <ul class="daftar-master-barang">
+                <li>
+                    <article class="kartu-barang">
+                        <header class="header-barang">
+                            <h4>Minyak goreng 1L</h4>
+                            <button type="button" aria-label="Opsi untuk Minyak goreng 1L">&ctdot;</button>
+                        </header>
+                        <div class="info-barang">
+                            <p class="kategori-barang">Sembako</p>
+                            <p class="harga-barang"><strong>Rp 18.500</strong></p>
+                        </div>
+                        <footer>
+                            <p>Terakhir diubah : <time datetime="10:42">Hari ini, 10:42</time></p>
+                        </footer>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="kartu-barang">
+                        <header class="header-barang">
+                            <h4>Gula pasir 1 kg</h4>
+                            <button type="button" aria-label="Opsi untuk Gula pasir 1 kg">&ctdot;</button>
+                        </header>
+                        <div class="info-barang">
+                            <p class="kategori-barang">Sembako</p>
+                            <p class="harga-barang"><strong>Rp 17.000</strong></p>
+                        </div>
+                        <footer>
+                            <p>Terakhir diubah : <time datetime="09:18">Hari ini, 09:18</time></p>
+                        </footer>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="kartu-barang">
+                        <header class="header-barang">
+                            <h4>Mi instan goreng</h4>
+                            <button type="button" aria-label="Opsi untuk Mi instan goreng">&ctdot;</button>
+                        </header>
+                        <div class="info-barang">
+                            <p class="kategori-barang">Makanan ringan</p>
+                            <p class="harga-barang"><strong>Rp 3.500</strong></p>
+                        </div>
+                        <footer>
+                            <p>Terakhir diubah : <time datetime="18:30">Kemarin, 18:30</time></p>
+                        </footer>
+                    </article>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Navigasi Bawah -->
+    <nav class="nav-bawah" aria-label="Navigasi utama">
+        <ul>
+            <li>
+                <a href="dashboard.html" aria-current="page">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+            </li>
+            <li>
+                <a href="master-barang.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    <span>Master Barang</span>
+                </a>
+            </li>
+            <li>
+                <a href="update-harga.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="7" y1="19" x2="7" y2="5"></line>
+                        <polyline points="3 9 7 5 11 9"></polyline>
+                        <line x1="17" y1="5" x2="17" y2="19"></line>
+                        <polyline points="13 15 17 19 21 15"></polyline>
+                    </svg>
+                    <span>Update Harga</span>
+                </a>
+            </li>
+            <li>
+                <a href="riwayat-harga.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                        <path d="M3 3v5h5"></path>
+                        <polyline points="12 7 12 12 15 15"></polyline>
+                    </svg>
+                    <span>Riwayat Harga</span>
+                </a>
+            </li>
+            <li>
+                <a href="pengaturan.html">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                    </svg>
+                    <span>Pengaturan</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
 </body>
 </html>
