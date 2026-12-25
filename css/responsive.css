@@ -1,0 +1,333 @@
+/* ==========================================================================
+   css/responsive.css
+   File tambahan khusus responsif HP & foldable (seperti Samsung Flip)
+   Tidak mengubah/mengganti isi css/style.css
+   ========================================================================== */
+
+/* Penyesuaian dasar fleksibel tanpa mengubah desain desktop/default */
+body.halaman-dashboard,
+body.halaman-master-barang,
+body.halaman-update-harga,
+body.halaman-riwayat,
+body:has(.footer-pengaturan) {
+    overflow-x: hidden;
+    min-height: 100dvh; /* Mengikuti tinggi layar aktif saat address bar berubah */
+}
+
+body:has(.footer-pengaturan) {
+    padding-bottom: 84px; /* Cegah bagian bawah kartu Pengaturan tertutup nav tetap */
+}
+
+body:has(.footer-pengaturan) .footer-pengaturan,
+body:has(.footer-pengaturan) .footer-pengaturan * {
+    box-sizing: border-box;
+}
+
+/* Skala teks fleksibel saat lebar / display zoom HP berubah */
+body.halaman-dashboard #pricely h1,
+body.halaman-master-barang #pricely h1,
+body.halaman-update-harga #pricely h1,
+body.halaman-riwayat #pricely h1 {
+    font-size: clamp(1.35rem, 6vw, 1.75rem);
+}
+
+body.halaman-dashboard .header-dashboard h2,
+body.halaman-master-barang .judul-master,
+body.halaman-update-harga .header-halaman h2,
+body.halaman-riwayat .header-halaman h2 {
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+}
+
+body.halaman-dashboard .kartu-ringkasan dd {
+    font-size: clamp(1.35rem, 6.5vw, 1.75rem);
+}
+
+/* Cegah elemen di dalam flex mendorong scroll horizontal */
+body.halaman-dashboard .brand-pricely,
+body.halaman-master-barang .brand-pricely,
+body.halaman-update-harga .brand-pricely,
+body.halaman-riwayat .brand-pricely,
+body.halaman-dashboard .judul-status > *,
+body.halaman-master-barang .judul-status > *,
+body.halaman-riwayat .judul-status > *,
+body.halaman-dashboard .harga-lama,
+body.halaman-dashboard .input-harga-baru,
+body.halaman-master-barang .info-produk,
+body.halaman-update-harga .form-cari input,
+body.halaman-update-harga .harga-lama,
+body.halaman-update-harga .input-harga-baru,
+body.halaman-riwayat .grup-filter,
+body.halaman-riwayat .kolom-harga {
+    min-width: 0;
+}
+
+/* Ruang aman bawah untuk HP berlayar penuh dengan gesture bar */
+body.halaman-dashboard .nav-bawah,
+body.halaman-master-barang .nav-bawah,
+body.halaman-update-harga .nav-bawah,
+body.halaman-riwayat .nav-bawah,
+.footer-pengaturan .nav-bawah {
+    padding-bottom: calc(6px + env(safe-area-inset-bottom));
+}
+
+/* ==========================================================================
+   1. LEBAR SEMPIT / DISPLAY ZOOM BESAR (<= 360px)
+   ========================================================================== */
+@media (max-width: 360px) {
+    body:has(#login) #pricely h1 {
+        font-size: clamp(1.6rem, 8vw, 2.5rem);
+    }
+
+    body.halaman-dashboard #pricely,
+    body.halaman-master-barang #pricely,
+    body.halaman-update-harga #pricely,
+    body.halaman-riwayat #pricely {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    body.halaman-dashboard .avatar-admin,
+    body.halaman-master-barang .avatar-admin,
+    body.halaman-update-harga .avatar-admin,
+    body.halaman-riwayat .avatar-admin {
+        width: 32px;
+        height: 32px;
+        font-size: 0.72rem;
+    }
+
+    body.halaman-dashboard .peran-admin,
+    body.halaman-master-barang .peran-admin,
+    body.halaman-update-harga .peran-admin,
+    body.halaman-riwayat .peran-admin {
+        display: none;
+    }
+
+    body.halaman-dashboard .judul-status,
+    body.halaman-master-barang .judul-status,
+    body.halaman-riwayat .judul-status,
+    body.halaman-dashboard .baris-harga,
+    body.halaman-update-harga .baris-harga,
+    body.halaman-riwayat .baris-select {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    body.halaman-dashboard .input-harga-baru,
+    body.halaman-update-harga .input-harga-baru {
+        width: 100%;
+    }
+
+    body.halaman-riwayat .grup-filter {
+        flex: 1 1 100%;
+    }
+
+    body.halaman-dashboard .nav-bawah a,
+    body.halaman-dashboard .nav-bawah a[href="dashboard.html"],
+    body.halaman-master-barang .link-nav,
+    body.halaman-master-barang .nav-bawah a[href="dashboard.html"],
+    body.halaman-master-barang .item-nav > span,
+    body.halaman-update-harga .nav-bawah a,
+    body.halaman-riwayat .nav-bawah a,
+    .footer-pengaturan .link-nav,
+    .footer-pengaturan .nav-bawah a[href="dashboard.html"] {
+        font-size: 0.6rem;
+        padding: 8px 2px;
+        max-width: none;
+    }
+}
+
+/* ==========================================================================
+   2. TINGGI PENDEK (<= 600px)
+   Misalnya split-screen, layar lipat setengah terbuka, atau resolusi pendek
+   ========================================================================== */
+@media (max-height: 600px) {
+    body.halaman-dashboard,
+    body.halaman-master-barang,
+    body.halaman-update-harga,
+    body.halaman-riwayat,
+    body:has(.footer-pengaturan) {
+        padding-bottom: 64px;
+    }
+
+    body.halaman-dashboard #pricely,
+    body.halaman-master-barang #pricely,
+    body.halaman-update-harga #pricely,
+    body.halaman-riwayat #pricely {
+        padding: 8px 14px;
+    }
+
+    body.halaman-dashboard #pricely p,
+    body.halaman-master-barang #pricely p,
+    body.halaman-update-harga #pricely p,
+    body.halaman-riwayat #pricely p {
+        font-size: 0.58rem;
+    }
+
+    body.halaman-dashboard .avatar-admin,
+    body.halaman-master-barang .avatar-admin,
+    body.halaman-update-harga .avatar-admin,
+    body.halaman-riwayat .avatar-admin {
+        width: 32px;
+        height: 32px;
+        font-size: 0.72rem;
+    }
+
+    body.halaman-dashboard .header-dashboard,
+    body.halaman-master-barang .header-master,
+    body.halaman-update-harga .header-halaman,
+    body.halaman-riwayat .header-halaman {
+        padding: 12px 16px;
+    }
+
+    body.halaman-dashboard main > section {
+        padding: 14px;
+        margin-bottom: 12px;
+    }
+
+    body.halaman-dashboard .kartu-ringkasan,
+    body.halaman-master-barang .kartu-produk,
+    body.halaman-update-harga .item-update-harga,
+    body.halaman-riwayat .item-riwayat {
+        padding: 12px 14px;
+    }
+
+    body.halaman-master-barang .kartu-produk {
+        gap: 8px;
+    }
+
+    body.halaman-master-barang .ringkasan-master {
+        padding: 14px 16px 8px;
+    }
+
+    body.halaman-master-barang .filter-master {
+        padding: 6px 16px 14px;
+        margin-bottom: 12px;
+    }
+
+    #informasi-warung,
+    #akun-pemilik,
+    #preferensi-aplikasi,
+    #sesi-akses {
+        padding: 16px;
+    }
+
+    body.halaman-dashboard .nav-bawah,
+    body.halaman-master-barang .nav-bawah,
+    body.halaman-update-harga .nav-bawah,
+    body.halaman-riwayat .nav-bawah,
+    .footer-pengaturan .nav-bawah {
+        padding: 4px 6px calc(4px + env(safe-area-inset-bottom));
+    }
+
+    body.halaman-dashboard .nav-bawah svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    body.halaman-dashboard .nav-bawah a,
+    body.halaman-dashboard .nav-bawah a[href="dashboard.html"],
+    body.halaman-master-barang .link-nav,
+    body.halaman-master-barang .nav-bawah a[href="dashboard.html"],
+    body.halaman-master-barang .item-nav > span,
+    body.halaman-update-harga .nav-bawah a,
+    body.halaman-riwayat .nav-bawah a,
+    .footer-pengaturan .link-nav,
+    .footer-pengaturan .nav-bawah a[href="dashboard.html"] {
+        padding: 6px 4px;
+        gap: 2px;
+        font-size: 0.62rem;
+    }
+}
+
+/* ==========================================================================
+   3. SANGAT PENDEK (<= 450px)
+   Misalnya layar luar HP flip, keyboard aktif, atau HP landscape
+   Melepas fixed nav supaya input dan konten tidak tertutup
+   ========================================================================== */
+@media (max-height: 450px) {
+    body.halaman-dashboard,
+    body.halaman-master-barang,
+    body.halaman-update-harga,
+    body.halaman-riwayat,
+    body:has(.footer-pengaturan) {
+        padding-bottom: 0;
+    }
+
+    body.halaman-dashboard #pricely p,
+    body.halaman-master-barang #pricely p,
+    body.halaman-update-harga #pricely p,
+    body.halaman-riwayat #pricely p {
+        display: none;
+    }
+
+    body.halaman-dashboard .nav-bawah,
+    body.halaman-master-barang .nav-bawah,
+    body.halaman-update-harga .nav-bawah,
+    body.halaman-riwayat .nav-bawah,
+    .footer-pengaturan .nav-bawah {
+        position: static;
+        padding-bottom: calc(8px + env(safe-area-inset-bottom));
+    }
+}
+
+/* ==========================================================================
+   4. LEBAR BERTAMBAH TAPI TINGGI TETAP PENDEK
+   Mengoptimalkan ruang horizontal tanpa memicu layout tablet/iPad
+   ========================================================================== */
+@media (min-width: 481px) and (max-height: 500px) {
+    body.halaman-dashboard main,
+    body.halaman-master-barang .konten-master,
+    body.halaman-update-harga main,
+    body.halaman-riwayat main,
+    body.halaman-dashboard .nav-bawah ul,
+    body.halaman-master-barang .daftar-nav,
+    body.halaman-update-harga .nav-bawah ul,
+    body.halaman-riwayat .nav-bawah ul,
+    .footer-pengaturan .daftar-nav {
+        max-width: 640px;
+    }
+
+    #informasi-warung,
+    #akun-pemilik,
+    #preferensi-aplikasi,
+    #sesi-akses {
+        max-width: 640px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    body.halaman-dashboard .daftar-ringkasan {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    body.halaman-dashboard .kartu-ringkasan {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    body.halaman-dashboard .kartu-ringkasan dd {
+        font-size: 1.3rem;
+    }
+
+    body.halaman-master-barang .form-cari-barang {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    body.halaman-master-barang .input-cari {
+        flex: 2;
+    }
+
+    body.halaman-master-barang .select-kategori {
+        flex: 1;
+        min-width: 170px;
+    }
+
+    body.halaman-master-barang .daftar-produk {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
