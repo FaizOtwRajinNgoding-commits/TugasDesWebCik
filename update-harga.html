@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Harga - Pricely</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="halaman-update-harga">
+
+    <header id="pricely">
+        <div class="brand-pricely">
+            <h1>Pricely.</h1>
+            <p>PRICE MANAGEMENT</p>
+        </div>
+        <a href="pengaturan.html" class="profil-admin">
+            <span class="info-admin">
+                <span class="nama-admin">Admin Warung</span>
+                <span class="peran-admin">Pemilik</span>
+            </span>
+            <span class="avatar-admin">PW</span>
+        </a>
+    </header>
+
+    <main>
+        <header class="header-halaman">
+            <div class="judul-status">
+                <h2>Update Harga</h2>
+            </div>
+            <p>Perbarui harga satu persatu atau beberapa barang sekaligus.</p>
+        </header>
+
+        <section id="pencarian">
+            <h2>Perubahan harga barang</h2>
+            <p>Masukan harga baru lalu simpan untuk memperbarui katalog penjaga warung.</p>
+
+            <form action="" method="get" class="form-cari">
+                <label for="cari-barang" class="sr-only">Cari nama barang atau SKU</label>
+                <input
+                    type="search"
+                    id="cari-barang"
+                    name="cari"
+                    placeholder="Cari nama barang atau SKU"
+                >
+                <button type="submit">Cari</button>
+            </form>
+
+            <form action="" method="post" class="form-update-harga">
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h3>Minyak Goreng Bimoli 2L</h3>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 36.000</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                        <label for="harga-minyak-2l">Harga baru</label>
+                        <input
+                            type="text"
+                            id="harga-minyak-2l"
+                            name="harga_minyak_2l"
+                            placeholder="Contoh: Rp 38.000">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h3>Beras Ramos Premium 5kg</h3>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 74.000</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-beras-5kg">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-beras-5kg"
+                                name="harga_beras_5kg"
+                                placeholder="Contoh: Rp 72.000">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h3>Gula Pasir Gulaku 1kg</h3>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 16.500</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-gula-1kg">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-gula-1kg"
+                                name="harga_gula_1kg"
+                                placeholder="Contoh: Rp 17.500">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h3>Mi Instan Goreng</h3>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 3.500</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-mi-instan">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-mi-instan"
+                                name="harga_mi_instan"
+                                placeholder="Contoh: Rp 4.500">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h3>Tepung Terigu 1kg</h3>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 13.000</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-tepung-terigu-1kg">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-tepung-terigu-1kg"
+                                name="harga_tepung_terigu_1kg"
+                                placeholder="Contoh: Rp 15.000">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="item-update-harga">
+                    <div class="baris-atas-produk">
+                        <h3>Telur ayam 1kg</h3>
+                    </div>
+                    <div class="baris-harga">
+                        <div class="harga-lama">
+                            <p>Harga saat ini</p>
+                            <p><strong>Rp 29.000</strong></p>
+                        </div>
+                        <div class="input-harga-baru">
+                            <label for="harga-telur-ayam-1kg">Harga baru</label>
+                            <input
+                                type="text"
+                                id="harga-telur-ayam-1kg"
+                                name="harga_telur_ayam_1kg"
+                                placeholder="Contoh: Rp 33.000">
+                        </div>
+                    </div>
+                </article>
+
+                <button type="submit">Simpan Perubahan Harga &rarr;</button>
+            </form>
+        </section>
+
+        <aside class="kotak-info">
+            <h2>Butuh mengubah satu barang saja?</h2>
+            <p>Pilih barang dari Master Barang untuk membuka detail dan mengubah harga stock.</p>
+            <br>
+            <button type="submit">Buka Master Barang &rarr;</button>
+        </aside>
+    </main>
+
+    <nav class="nav-bawah" aria-label="Navigasi Utama">
+        <ul>
+            <li><a href="dashboard.html">Overview</a></li>
+            <li><a href="barang.html">Master Barang</a></li>
+            <li><a href="update-harga.html" aria-current="page">Update Harga</a></li>
+            <li><a href="riwayat-harga.html">Riwayat harga</a></li>
+            <li><a href="pengaturan.html">Pengaturan</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>

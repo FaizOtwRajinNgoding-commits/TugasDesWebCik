@@ -1009,3 +1009,378 @@ body.halaman-dashboard .nav-bawah a[aria-current="page"] {
     color: var(--warna-sekunder);
     font-weight: 600;
 }
+
+/* KHUSUS UPDATE HARGA & RIWAYAT HARGA */
+/* Pengaturan dasar halaman */
+body.halaman-update-harga,
+body.halaman-riwayat {
+    margin: 0;
+    padding-bottom: 80px;
+}
+
+body.halaman-update-harga *,
+body.halaman-riwayat * {
+    box-sizing: border-box;
+}
+
+/* Sembunyikan elemen bantu aksesibilitas */
+.halaman-update-harga .sr-only,
+.halaman-riwayat .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+/* Header atas identitas Pricely */
+.halaman-update-harga #pricely,
+.halaman-riwayat #pricely {
+    background-color: var(--warna-utama);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    border-radius: 0;
+}
+
+.halaman-update-harga #pricely h1,
+.halaman-riwayat #pricely h1 {
+    margin: 0;
+    color: var(--warna-garis);
+    font-family: var(--font-judul);
+    font-size: 1.7rem;
+    line-height: 1.1;
+}
+
+.halaman-update-harga #pricely p,
+.halaman-riwayat #pricely p {
+    margin: 2px 0 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+}
+
+/* Profil admin di pojok kanan header */
+.halaman-update-harga .profil-admin,
+.halaman-riwayat .profil-admin {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--warna-garis);
+}
+
+.halaman-update-harga .info-admin,
+.halaman-riwayat .info-admin {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    font-size: 0.75rem;
+}
+
+.halaman-update-harga .nama-admin,
+.halaman-riwayat .nama-admin {
+    font-weight: 600;
+}
+
+.halaman-update-harga .avatar-admin,
+.halaman-riwayat .avatar-admin {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--warna-sekunder);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* Wadah utama mobile-first */
+.halaman-update-harga main,
+.halaman-riwayat main {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* Judul halaman & status warung */
+.halaman-update-harga .header-halaman,
+.halaman-riwayat .header-halaman {
+    background-color: var(--warna-garis);
+    padding: 18px 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #E5ECEF;
+}
+
+.halaman-riwayat .judul-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.halaman-update-harga .header-halaman h2,
+.halaman-riwayat .header-halaman h2 {
+    margin: 0;
+    font-family: var(--font-judul);
+    font-size: 1.45rem;
+    color: var(--warna-teks);
+}
+
+.halaman-update-harga .header-halaman p,
+.halaman-riwayat .header-halaman p {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+    color: #6B7C85;
+}
+
+.halaman-riwayat .status-warung {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: #E6F6EC;
+    color: #16794F;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Section & judul sub-bagian */
+.halaman-update-harga main > section,
+.halaman-riwayat #aktivitas-riwayat {
+    margin: 0 16px 16px;
+}
+
+.halaman-update-harga main > section > h2,
+.halaman-riwayat #aktivitas-riwayat > h2 {
+    margin: 0;
+    font-family: var(--font-judul);
+    font-size: 1.15rem;
+}
+
+.halaman-update-harga main > section > p,
+.halaman-riwayat #aktivitas-riwayat > p {
+    margin: 4px 0 14px;
+    font-size: 0.82rem;
+    color: #6B7C85;
+}
+
+/* Form pencarian & filter */
+.halaman-update-harga .form-cari,
+.halaman-update-harga .form-update-harga,
+.halaman-riwayat .form-filter {
+    max-width: none;
+    width: 100%;
+}
+
+.halaman-update-harga .form-cari {
+    display: flex;
+    gap: 8px;
+    background-color: var(--warna-garis);
+    border: 1px solid #D5DFE3;
+    border-radius: 12px;
+    padding: 4px 6px 4px 12px;
+    margin-bottom: 16px;
+}
+
+.halaman-update-harga .form-cari input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 0.875rem;
+}
+
+.halaman-update-harga .form-cari button {
+    width: auto;
+    padding: 8px 14px;
+    background-color: var(--warna-sekunder);
+    color: var(--warna-garis);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.halaman-riwayat .baris-select {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.halaman-riwayat .grup-filter {
+    flex: 1;
+}
+
+.halaman-riwayat .form-filter {
+    margin-bottom: 16px;
+}
+
+.halaman-riwayat .form-filter label,
+.halaman-update-harga .input-harga-baru label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.halaman-riwayat .form-filter select,
+.halaman-riwayat .form-filter input,
+.halaman-update-harga .input-harga-baru input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #D5DFE3;
+    border-radius: 10px;
+    background-color: var(--warna-garis);
+    font-size: 0.875rem;
+    outline: none;
+}
+
+/* Kartu item update harga & riwayat harga */
+.halaman-update-harga .item-update-harga,
+.halaman-riwayat .item-riwayat {
+    background-color: var(--warna-garis);
+    border: 1px solid #EDF2F4;
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(18, 51, 69, 0.04);
+}
+
+.halaman-update-harga .item-update-harga h3,
+.halaman-riwayat .item-riwayat h3 {
+    margin: 0 0 10px;
+    font-size: 0.95rem;
+}
+
+.halaman-update-harga .baris-harga,
+.halaman-riwayat .perbandingan-harga {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.halaman-update-harga .harga-lama p,
+.halaman-riwayat .kolom-harga p {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #6B7C85;
+}
+
+.halaman-update-harga .harga-lama strong,
+.halaman-riwayat .nilai-lama {
+    display: block;
+    margin-top: 3px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #4D626E;
+}
+
+.halaman-update-harga .input-harga-baru {
+    width: 52%;
+}
+
+/* Detail khusus kartu riwayat */
+.halaman-riwayat .daftar-riwayat {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.halaman-riwayat .kolom-harga {
+    flex: 1;
+}
+
+.halaman-riwayat .nilai-baru {
+    margin-top: 3px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #16794F;
+}
+
+/* Kotak info & tombol utama */
+.halaman-update-harga aside.kotak-info {
+    background-color: #E3F1F1;
+    margin: 0 16px 16px;
+    padding: 18px 16px;
+    border-radius: 16px;
+}
+
+.halaman-update-harga aside.kotak-info h2 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.halaman-update-harga aside.kotak-info p {
+    margin: 6px 0 0;
+    font-size: 0.82rem;
+    color: #5B6D76;
+}
+
+.halaman-update-harga .form-update-harga button,
+.halaman-update-harga aside.kotak-info button {
+    width: 100%;
+    max-width: none;
+    padding: 14px;
+    background-color: var(--warna-sekunder);
+    color: var(--warna-garis);
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Navigasi bawah teks saja */
+.halaman-update-harga .nav-bawah,
+.halaman-riwayat .nav-bawah {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--warna-garis);
+    border-top: 1px solid #E5ECEF;
+    padding: 8px;
+}
+
+.halaman-update-harga .nav-bawah ul,
+.halaman-riwayat .nav-bawah ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 480px;
+    display: flex;
+    gap: 4px;
+}
+
+.halaman-update-harga .nav-bawah li,
+.halaman-riwayat .nav-bawah li {
+    flex: 1;
+}
+
+.halaman-update-harga .nav-bawah a,
+.halaman-riwayat .nav-bawah a {
+    display: block;
+    padding: 10px 4px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 0.72rem;
+    font-weight: 500;
+    text-align: center;
+    color: #6B7C85;
+}
+
+.halaman-update-harga .nav-bawah a[aria-current="page"],
+.halaman-riwayat .nav-bawah a[aria-current="page"] {
+    background-color: #E6F4F6;
+    color: var(--warna-sekunder);
+    font-weight: 700;
+}
+
+/* Penyesuaian layar desktop */
+@media (min-width: 768px) {
+    .halaman-update-harga main,
+    .halaman-update-harga .nav-bawah ul,
+    .halaman-riwayat main,
+    .halaman-riwayat .nav-bawah ul {
+        max-width: 680px;
+    }
+}

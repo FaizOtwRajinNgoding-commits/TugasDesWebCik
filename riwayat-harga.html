@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Harga - Pricely</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="halaman-riwayat">
+
+    <header id="pricely">
+        <div class="brand-pricely">
+            <h1>Pricely.</h1>
+            <p>PRICE MANAGEMENT</p>
+        </div>
+        <a href="pengaturan.html" class="profil-admin">
+            <span class="info-admin">
+                <span class="nama-admin">Admin Warung</span>
+                <span class="peran-admin">Pemilik</span>
+            </span>
+            <span class="avatar-admin">AR</span>
+        </a>
+    </header>
+
+    <main>
+        <header class="header-halaman">
+            <div class="judul-status">
+                <h2>Riwayat Harga</h2>
+                <span class="status-warung">Warung aktif</span>
+            </div>
+            <p>Lacak perubahan harga dan siapa yang memperbaruinya.</p>
+        </header>
+
+        <section id="aktivitas-riwayat">
+            <h2>Aktivitas perubahan harga</h2>
+            <p>Riwayat contoh untuk memudahkan pemantauan perubahan harga.</p>
+
+            <form action="" method="get" class="form-filter">
+                <div class="baris-select">
+                    <div class="grup-filter">
+                        <label for="filter-periode">Periode</label>
+                        <select id="filter-periode" name="periode">
+                            <option value="7-hari" selected>7 hari terakhir</option>
+                            <option value="30-hari">30 hari terakhir</option>
+                            <option value="semua-waktu">Semua waktu</option>
+                        </select>
+                    </div>
+
+                    <div class="grup-filter">
+                        <label for="filter-kategori">Kategori</label>
+                        <select id="filter-kategori" name="kategori">
+                            <option value="semua" selected>Semua kategori</option>
+                            <option value="sembako">Sembako</option>
+                            <option value="minuman">Minuman</option>
+                            <option value="bumbu">Bumbu Dapur</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grup-cari">
+                    <label for="cari-barang">Cari barang</label>
+                    <input type="search" id="cari-barang" name="cari" placeholder="Nama barang">
+                </div>
+
+                <button type="submit" class="sr-only">Cari Riwayat</button>
+            </form>
+
+            <ul class="daftar-riwayat">
+                <li class="item-riwayat">
+                    <h3>Minyak goreng 1 L</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 18.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 18.500</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Gula pasir 1 kg</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 16.500</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 17.000</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Mi instan goreng</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 3.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 3.500</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Telur ayam 1 kg</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 28.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 29.000</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Kopi sachet</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 1.500</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 2.000</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Tepung terigu 1 kg</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 12.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 12.500</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Beras Ramos 5 kg</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 72.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 74.000</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Air mineral 600 ml</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 3.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 3.500</p>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="item-riwayat">
+                    <h3>Bawang merah 250 g</h3>
+                    <div class="perbandingan-harga">
+                        <div class="kolom-harga">
+                            <p>Harga lama</p>
+                            <p class="nilai-lama">Rp 9.000</p>
+                        </div>
+                        <span class="panah-harga">&rarr;</span>
+                        <div class="kolom-harga">
+                            <p>Harga baru</p>
+                            <p class="nilai-baru">Rp 10.000</p>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <nav class="nav-bawah" aria-label="Navigasi Utama">
+        <ul>
+            <li><a href="dashboard.html">Overview</a></li>
+            <li><a href="barang.html">Master Barang</a></li>
+            <li><a href="update-harga.html">Update Harga</a></li>
+            <li><a href="riwayat-harga.html" aria-current="page">Riwayat harga</a></li>
+            <li><a href="pengaturan.html">Pengaturan</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>
