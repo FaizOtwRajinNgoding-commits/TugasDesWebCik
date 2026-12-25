@@ -1010,8 +1010,6 @@ body.halaman-dashboard .nav-bawah a[aria-current="page"] {
     font-weight: 600;
 }
 
-/* KHUSUS UPDATE HARGA & RIWAYAT HARGA */
-/* Pengaturan dasar halaman */
 body.halaman-update-harga,
 body.halaman-riwayat {
     margin: 0;
@@ -1023,7 +1021,6 @@ body.halaman-riwayat * {
     box-sizing: border-box;
 }
 
-/* Sembunyikan elemen bantu aksesibilitas */
 .halaman-update-harga .sr-only,
 .halaman-riwayat .sr-only {
     position: absolute;
@@ -1033,7 +1030,6 @@ body.halaman-riwayat * {
     clip: rect(0, 0, 0, 0);
 }
 
-/* Header atas identitas Pricely */
 .halaman-update-harga #pricely,
 .halaman-riwayat #pricely {
     background-color: var(--warna-utama);
@@ -1061,7 +1057,6 @@ body.halaman-riwayat * {
     letter-spacing: 0.08em;
 }
 
-/* Profil admin di pojok kanan header */
 .halaman-update-harga .profil-admin,
 .halaman-riwayat .profil-admin {
     display: flex;
@@ -1097,14 +1092,12 @@ body.halaman-riwayat * {
     font-weight: 700;
 }
 
-/* Wadah utama mobile-first */
 .halaman-update-harga main,
 .halaman-riwayat main {
     max-width: 480px;
     margin: 0 auto;
 }
 
-/* Judul halaman & status warung */
 .halaman-update-harga .header-halaman,
 .halaman-riwayat .header-halaman {
     background-color: var(--warna-garis);
@@ -1143,7 +1136,6 @@ body.halaman-riwayat * {
     font-weight: 600;
 }
 
-/* Section & judul sub-bagian */
 .halaman-update-harga main > section,
 .halaman-riwayat #aktivitas-riwayat {
     margin: 0 16px 16px;
@@ -1163,7 +1155,6 @@ body.halaman-riwayat * {
     color: #6B7C85;
 }
 
-/* Form pencarian & filter */
 .halaman-update-harga .form-cari,
 .halaman-update-harga .form-update-harga,
 .halaman-riwayat .form-filter {
@@ -1233,7 +1224,6 @@ body.halaman-riwayat * {
     outline: none;
 }
 
-/* Kartu item update harga & riwayat harga */
 .halaman-update-harga .item-update-harga,
 .halaman-riwayat .item-riwayat {
     background-color: var(--warna-garis);
@@ -1278,7 +1268,6 @@ body.halaman-riwayat * {
     width: 52%;
 }
 
-/* Detail khusus kartu riwayat */
 .halaman-riwayat .daftar-riwayat {
     list-style: none;
     padding: 0;
@@ -1296,7 +1285,6 @@ body.halaman-riwayat * {
     color: #16794F;
 }
 
-/* Kotak info & tombol utama */
 .halaman-update-harga aside.kotak-info {
     background-color: #E3F1F1;
     margin: 0 16px 16px;
@@ -1329,7 +1317,6 @@ body.halaman-riwayat * {
     cursor: pointer;
 }
 
-/* Navigasi bawah teks saja */
 .halaman-update-harga .nav-bawah,
 .halaman-riwayat .nav-bawah {
     position: fixed;
@@ -1375,7 +1362,6 @@ body.halaman-riwayat * {
     font-weight: 700;
 }
 
-/* Penyesuaian layar desktop */
 @media (min-width: 768px) {
     .halaman-update-harga main,
     .halaman-update-harga .nav-bawah ul,
