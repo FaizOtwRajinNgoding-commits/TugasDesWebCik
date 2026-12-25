@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Barang - Pricely.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="halaman-master-barang">
+    <header id="pricely" class="header-utama">
+        <div class="brand-pricely">
+            <h1>Pricely.</h1>
+            <p>PRICE MANAGEMENT</p>
+        </div>
+
+        <a href="pengaturan.html" class="profil-admin" aria-label="Pengaturan profil Admin Warung">
+            <div class="info-admin">
+                <span class="nama-admin">Admin Warung</span>
+                <span class="peran-admin">Pemilik</span>
+            </div>
+            <span class="avatar-admin" aria-hidden="true">AR</span>
+        </a>
+    </header>
+    <main class="konten-master">
+        <section class="header-master">
+            <div class="judul-status">
+                <h2 class="judul-master">Master Barang</h2>
+                <p class="status-warung">Warung aktif</p>
+            </div>
+            <p class="deskripsi-master">Kelola katalog produk, kategori, dan status stok</p>
+        </section>
+        <section class="ringkasan-master">
+            <h4 class="judul-ringkasan">24 Barang Terdaftar</h4>
+            <p class="deskripsi-ringkasan">Data contoh untuk kebutuhan toko sembako</p>
+            <button type="button" class="tambah-barang">Tambah Barang</button>
+        </section>
+        <section class="filter-master">
+            <h5 class="judul-filter">Cari barang</h5>
+            <form class="form-cari-barang" action="#" method="get">
+                <label class="label-filter" for="cari-barang"></label>
+                <input class="input-cari" type="text" id="cari-barang" name="nama-baranng" placeholder="Nama barang atau SKU">
+                
+                <label class="label-filter" for="kategori"></label>
+                <select class="select-kategori" name="kategori" id="kategori">
+                    <option value="semua">Semua kategori</option>
+                    <option value="Sembako">Sembako</option>
+                    <option value="Minuman">Minuman</option>
+                    <option value="Bumbu-dapur">Bumbu dapur</option>
+                    <option value="Makanan-ringan">Makanan ringan</option>
+                    <option value="Kebutuhan-rumah">Kebutuhan rumah</option>
+                </select>
+            </form>
+        </section>
+        <section class="daftar-produk-section">
+            <ul class="daftar-produk">
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Beras Ramos 5 Kg</h3>
+                        <p class="kategori-produk">Sembako</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 74.000</p>
+                    </div>
+                </li>
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Beras Ramos 1 Kg</h3>
+                        <p class="kategori-produk">Sembako</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 15.500</p>
+                    </div>
+                </li>
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Minyak goreng 1 L</h3>
+                        <p class="kategori-produk">Sembako</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 18.500</p>
+                    </div>
+                </li>
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Gula pasir 1 kg</h3>
+                        <p class="kategori-produk">Sembako</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 17.000</p>
+                    </div>
+                </li>
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Garam dapur 250 g</h3>
+                        <p class="kategori-produk">Bumbu</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 3.000</p>
+                    </div>
+                </li>
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Mie instan goreng</h3>
+                        <p class="kategori-produk">Makanan ringan</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 3.500</p>
+                    </div>
+                </li>
+                <li class="kartu-produk">
+                    <div class="info-produk">
+                        <h3 class="nama-produk">Air mineral 600 ml</h3>
+                        <p class="kategori-produk">Minuman</p>
+                    </div>
+                    <div class="harga-produk">
+                        <p class="label-harga">Harga jual</p>
+                        <p class="nominal-harga">Rp 3.500</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer class="footer-master">
+        <nav class="nav-bawah" aria-label="Navigasi utama">
+        <ul class="daftar-nav">
+            <li class="item-nav">
+                <a class="link-nav" href="dashboard.html">
+                    <span>Overview</span>
+                </a>
+            </li>
+            <li class="item-nav">
+                <a class="link-nav" href="masterbarang.html" aria-current="page">
+                    <span>Master Barang</span>
+                </a>
+            </li>
+            <li class="item-nav">
+                <a class="link-nav" href="update-harga.html">
+                    <span>Update Harga</span>
+                </a>
+            </li>
+            <li class="item-nav">
+                <a class="link-nav" href="riwayat-harga.html">
+                    <span>Riwayat Harga</span>
+                </a>
+            </li>
+            <li class="item-nav">
+                <a class="link-nav" href="pengaturan.html">
+                    <span>Pengaturan</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    </footer>
+</body>
+</html>
